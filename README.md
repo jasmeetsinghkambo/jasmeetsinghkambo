@@ -1,6 +1,6 @@
 # Hi, I'm Jasmeet 👋
 
-                          **AI Product Manager | Kellogg MBA | Zero-to-One Builder**
+**AI Product Manager | Kellogg MBA | Zero-to-One Builder**
 
 I build AI-powered platforms, digital products, and physical-digital experiences that solve practical user problems.
 
