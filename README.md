@@ -1,189 +1,202 @@
-# Hi, I'm Jasmeet
+# Hi, I'm Jasmeet 👋
 
-I am an **AI Product Manager and Kellogg MBA** focused on turning complex user problems into intuitive, scalable digital products.
+**AI Product Manager | Kellogg MBA | Zero-to-One Builder**
 
-My experience spans AI-enabled platforms, zero-to-one product development, digital transformation, user experience design, and technology-enabled business models. I have taken products and ventures from initial concept and customer discovery through prototyping, cross-functional execution, launch, and iteration.
+I build AI-powered platforms, digital products, and physical-digital experiences that solve practical user problems.
 
-## What I Work On
+My experience spans product discovery, user experience design, AI-assisted development, commercialization, cross-functional execution, and product launch. I have worked across AI, energy, mobility, venture capital, education, IoT, and experiential products.
 
-* AI product management
-* Zero-to-one product development
-* Product discovery and strategy
-* Retrieval-Augmented Generation applications
-* User experience and information architecture
-* Digital platforms and marketplaces
-* AI-assisted software development
-* Product launch and go-to-market execution
+## 🚀 What I Build
 
-## Featured Projects
+- AI-powered knowledge and workflow products
+- Zero-to-one digital platforms
+- Retrieval-Augmented Generation applications
+- Physical-digital products
+- Technology-enabled service businesses
+- User onboarding and decision-support experiences
+- Connected and IoT-enabled products
 
-### Kellogg Onboarding Guide
+## 🏆 Selected Product Highlights
+
+- **Built an AI onboarding platform** helping incoming Kellogg MBA students navigate recruiting, academics, housing, immigration, and campus life.
+- **Founded Kellogg's first Antarctica expedition**, validating demand from 150+ students and generating approximately $120K in bookings.
+- **Helped build and scale FuelKart**, an IoT-enabled fuel delivery platform that generated approximately $50M in gross revenue.
+- **Designed and launched Chicago Early Growth Ventures' public website**, including a searchable portfolio of 100+ investments.
+- **Built connected-product prototypes** spanning environmental automation, solar-powered cooling, and ambient computing.
+
+## 🧩 Featured Projects
+
+### 🎓 Kellogg Onboarding Guide
 
 An AI-powered onboarding and knowledge platform designed to help incoming Kellogg MBA students navigate recruiting, academics, housing, immigration, and campus life.
 
-I conceived, designed, and built the platform to address a recurring student problem: important information was fragmented across official webpages, documents, emails, spreadsheets, and informal peer networks.
+I identified the user problem, defined the product vision, designed the information architecture and experience, consolidated fragmented knowledge, and developed the platform using AI-assisted software development.
 
-My work included:
+The product includes:
 
-* Defining the product vision and target user needs
-* Designing the information architecture and user experience
-* Consolidating official resources and community knowledge
-* Developing the platform using AI-assisted software development
-* Building a Retrieval-Augmented Generation assistant
-* Testing common student questions and improving content structure
-
-The product includes a structured onboarding website and an AI-powered RAG assistant that enables natural-language access to curated resources.
+- A structured onboarding platform
+- An AI-powered RAG assistant
+- Curated official resources and community knowledge
+- Natural-language access to student information
 
 [View the live platform](https://kelloggjugaadh.lovable.app/)
 
 [Explore the RAG assistant](https://kellogg-rag.onrender.com/)
 
-[View the GitHub repository](https://github.com/jasmeetsinghkambo/kellogg-onboarding-guide)
+[View the repository](https://github.com/jasmeetsinghkambo/kellogg-onboarding-guide)
 
 ---
 
-### Kellogg Antarctica Trek
+### 🧊 Kellogg Antarctica Trek
 
-Founded and launched Kellogg School of Management's first student-led Antarctica expedition, transforming an initial concept into a complete travel, leadership, and community experience.
+A zero-to-one experiential product created for Kellogg MBA students around adventure, community, leadership, and climate awareness.
 
-I treated the initiative as a zero-to-one product, beginning with demand validation and progressing through experience design, pricing, partnership development, digital infrastructure, customer acquisition, and launch.
+I owned the initiative from concept through launch, including customer discovery, demand validation, pricing, partnership development, digital experience design, participant onboarding, and go-to-market execution.
 
-My work included:
+**Key outcomes:**
 
-* Validating demand from more than 150 prospective participants
-* Defining the end-to-end participant experience
-* Designing the operating and financial model
-* Negotiating an exclusive partnership with an Antarctic expedition operator
-* Building the official website and participant playbook
-* Creating the recruitment and communication strategy
-* Recruiting a cohort of 16 MBA participants
-* Generating approximately $120,000 in expedition bookings
-* Establishing the foundation for a repeatable annual Kellogg program
+- 150+ prospective participants
+- 16 MBA participants in the inaugural cohort
+- Approximately $120K in expedition bookings
+- Exclusive expedition-operator partnership
+- Public website and participant playbook
+- Foundation for a repeatable annual program
 
-The project demonstrates product discovery, customer validation, experience design, go-to-market execution, partnership management, pricing, and cross-functional leadership.
+[View the live website](https://kelloggantarcticatrek.world/)
 
-[View the Kellogg Antarctica Trek website](https://kelloggantarcticatrek.world/)
+[View the repository](https://github.com/jasmeetsinghkambo/kellogg-antarctica-trek)
 
 ---
 
-### FuelKart
+### ⛽ FuelKart
 
-FuelKart was a technology-enabled doorstep fuel-delivery business developed to improve fuel access for enterprise and residential customers.
+A technology-enabled doorstep fuel delivery platform designed to make fuel procurement safer, faster, and more transparent.
 
-I helped commercialize the concept by integrating digital workflows, IoT-enabled delivery infrastructure, operational controls, and customer-focused service design.
+I helped commercialize and scale the product by connecting customer needs with IoT-enabled vehicles, GPS tracking, OTP verification, digital workflows, delivery partners, and operational controls.
 
-My work included:
+**Key outcomes:**
 
-* Translating a pilot concept into a scalable service model
-* Coordinating a 14-member cross-functional team
-* Designing technology-enabled delivery workflows
-* Integrating GPS, IoT, and OTP-based controls
-* Improving delivery speed and reliability
-* Supporting commercial launch and market expansion
-* Serving more than one million households and over 1,000 enterprise customers
-* Contributing to approximately $50 million in gross revenue
+- Approximately $50M in gross revenue
+- More than 1 million households reached
+- More than 1,000 enterprise customers
+- Approximately 50% reduction in delivery time
+- 14-member cross-functional team
 
-The initiative demonstrates product commercialization, platform operations, customer experience design, cross-functional execution, and technology-enabled business building.
+[View the product case study](https://github.com/jasmeetsinghkambo/fuelkart-product-case-study)
 
 ---
 
-### Chicago Early Growth Ventures Website
+### 📈 Chicago Early Growth Ventures
 
-Designed, developed, and launched Chicago Early Growth Ventures' public website from the ground up to strengthen founder engagement and communicate the firm's investment thesis, portfolio, team, and community.
+A founder-focused digital platform designed to communicate the firm's investment thesis, portfolio, team, and startup ecosystem resources.
 
-I owned the project end to end, from requirements gathering and information architecture through design, development, testing, and deployment.
+I owned the project end to end, from requirements gathering and information architecture through design, AI-assisted development, testing, and deployment.
 
-My work included:
+The product includes:
 
-* Translating business requirements into a clear digital product
-* Redesigning the user experience and content architecture
-* Structuring information for founders, investors, and ecosystem partners
-* Collaborating with venture partners on product requirements
-* Using AI-assisted development tools to accelerate implementation
-* Delivering a responsive, production-ready website
-* Strengthening the firm's digital presence and founder engagement experience
+- Searchable portfolio directory
+- Active investment and exit filtering
+- Founder-focused navigation
+- Responsive design
+- Structured investment-thesis communication
 
 [View the live website](https://chicagoearly.lovable.app/)
 
----
-
-### Smart Botanical Garden
-
-Designed an IoT-enabled rooftop garden system that monitored environmental conditions and automated cooling and irrigation.
-
-The system combined temperature, humidity, and light sensors with rooftop solar power and mist-based cooling.
-
-Key capabilities included:
-
-* Real-time environmental monitoring
-* Automated mist cooling
-* Temperature and humidity-based control logic
-* Solar-powered operation
-* Reduction in rooftop temperature by approximately 15°C
-* Integration of hardware, sensors, and automation
-
-The project demonstrates connected-product design, IoT prototyping, sustainability, and systems thinking.
+[View the repository](https://github.com/jasmeetsinghkambo/chicago-early-growth-website)
 
 ---
 
-### Raspberry Pi Smart Mirror
+### 🌱 Smart Botanical Garden
 
-Built a Raspberry Pi-powered smart mirror that integrated real-time information, entertainment, environmental data, and voice-controlled functionality into a single interface.
+An IoT-enabled rooftop garden system using environmental sensors, automated mist cooling, and solar power.
 
-The product included:
+The system monitored temperature, humidity, and light conditions and activated cooling based on environmental thresholds.
 
-* Date and time
-* Weather and air-quality information
-* RSS news
-* Spotify and YouTube
-* Screen casting
-* Moon phases
-* Voice-controlled interactions
-* Modular software components
+**Key outcome:** approximately 15°C reduction in rooftop temperature.
 
-The project demonstrates rapid prototyping, hardware-software integration, product experimentation, and user-interface design.
+[View the repository](https://github.com/jasmeetsinghkambo/smart-botanical-garden)
 
-## Product Approach
+---
 
-I approach product development through a structured process:
+### 🪞 Raspberry Pi Smart Mirror
 
-1. Identify a meaningful user problem
-2. Validate the need through research and customer feedback
-3. Define the product vision and success metrics
-4. Design the user journey and information architecture
-5. Build and test a functional prototype
-6. Coordinate cross-functional execution
-7. Launch, measure adoption, and iterate
+A connected home interface integrating real-time information, environmental data, entertainment, screen casting, and voice controls.
 
-## Background
+The product combined a Raspberry Pi, two-way mirror, modular software, and third-party services into a single ambient interface.
 
-I completed my MBA at Northwestern University's Kellogg School of Management, with a focus on strategy, operations, technology, and product development.
+[View the repository](https://github.com/jasmeetsinghkambo/raspberry-pi-smart-mirror)
 
-Before Kellogg, I spent more than nine years leading technology-enabled businesses, digital transformation initiatives, infrastructure programs, and cross-functional product launches.
+## 💡 My Product Strengths
 
-My experience includes:
+### Zero-to-One Execution
 
-* Launching a technology-enabled fuel-delivery business
-* Building AI-powered student platforms
-* Developing digital products and public websites
-* Leading large-scale energy and infrastructure initiatives
-* Managing multidisciplinary teams and external partners
-* Translating complex business problems into scalable products
+I convert ambiguous ideas into defined user problems, product concepts, prototypes, operating models, and launches.
 
-## Currently Exploring
+### Customer and Field Insight
 
-I am interested in AI Product Manager roles involving:
+I work directly with users and frontline teams to understand where proposed solutions fail in real-world conditions.
 
-* Enterprise AI
-* Generative AI products
-* Workflow automation
-* Knowledge-management platforms
-* Digital marketplaces
-* Climate and energy technology
-* Zero-to-one product development
-* Product-led transformation
+### AI-Assisted Product Building
 
-## Connect
+I use AI development tools to rapidly prototype and launch working digital experiences.
 
-* [LinkedIn](https://www.linkedin.com/in/jasmeetkambo/)
-* [GitHub](https://github.com/jasmeetsinghkambo)
+### Physical-Digital Products
+
+My experience includes products where software, operations, hardware, regulations, logistics, and customer experience must work together.
+
+### Commercial Ownership
+
+I connect product decisions with adoption, pricing, partnerships, revenue, and scalability.
+
+### Cross-Functional Leadership
+
+I have coordinated engineers, operators, vendors, commercial teams, safety teams, designers, and external partners.
+
+## 🛠️ Tools and Product Capabilities
+
+**Product**
+
+- Product discovery
+- Product strategy
+- User research
+- Customer journey mapping
+- Requirements definition
+- Information architecture
+- Prototyping
+- Product launch
+- Go-to-market
+- Product commercialization
+
+**AI and Digital**
+
+- Retrieval-Augmented Generation
+- Large Language Models
+- AI-assisted software development
+- Prompt design
+- Knowledge-base development
+- Lovable
+- Custom digital platforms
+
+**Connected Products**
+
+- IoT systems
+- GPS-enabled workflows
+- Raspberry Pi
+- Environmental sensors
+- Hardware-software integration
+- Automation logic
+
+## 🌍 Beyond Product
+
+Outside product work, I am:
+
+- A singer and guitarist
+- A PADI-certified scuba diver
+- A traveler drawn to remote and unusual places
+- The founder of Kellogg's first Antarctica expedition
+- Interested in climate, energy, AI, and emerging technology
+
+## 📫 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/jasmeetkambo/)
+- [GitHub](https://github.com/jasmeetsinghkambo)
